@@ -1,0 +1,35 @@
+# 虚拟环境
+rag_env/
+env/
+venv/
+.venv/
+
+# 各种结果目录（不需要上传）
+results/
+results_grid_search/
+results_test_last_dev/
+results_rag_only/
+results_transcript_only/
+results_test_last_test/
+results_test_last_train/
+results_test_last_test0.58/
+
+# 大文件和中间产物（以防万一）
+*.pt
+*.pth
+*.bin
+*.npz
+*.npy
+*.log
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 其他暂时不用的任何文件类型（如果以后需要可以删掉这一行）
+*~
